@@ -1,0 +1,5 @@
+# Backups und Daten niemals hochladen
+*Backup*.json
+*backup*.json
+*.json
+CLAUDE.md
